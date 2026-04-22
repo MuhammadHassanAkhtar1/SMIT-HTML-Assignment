@@ -1,0 +1,117 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0%;
+        box-sizing: border-box;
+    }
+    body{
+        font-size: 14px;
+        background: #f2f2f2;
+    }
+
+    .container{
+        background: white;
+        width: 500px;
+        padding: 25px;
+        margin: 50px auto 0;
+        border-top: 5px solid blue;
+        box-shadow: 0 0 7px 5px rgba(0, 0, 0, 0.5);
+
+    }
+    .container h2{
+        font-size: 24px;
+        line-height: 24px;
+        padding: 30px;
+        text-align: center;
+    }
+    .input-name{
+        width: 90%;
+        position: relative;
+        margin: 20px auto;
+    }
+
+    .back{
+        text-decoration: none;
+        text-align: center;
+        margin-left: 100px;
+        font-size: 20px;
+        color: black;
+        position: relative;
+    }
+</style>
+<body>
+
+  <div class="container">
+    <h2>Signup Form</h2>
+    <div class="form-container">
+        <form>
+            <div class="input-name">
+
+              <input type="text" placeholder="First Name" class="name">
+
+
+              <span>
+                <input type="text" placeholder="LastName" class="name">
+              </span>
+
+            </div>
+
+                    <div class="input-name">
+              <input type="email" placeholder="Email" class="text-name">
+            </div>
+
+            <div class="input-name">
+              <input type="password" placeholder="Password" class="text-name">
+            </div>
+
+            <div class="input-name">
+              <input type="password" placeholder="Confirm Password" class="text-name">
+            </div>
+
+                <div class="input-name">
+              <input type="radio" class="radio-button" name="r1">
+
+              <label>Male</label>
+
+               <input type="radio" class="radio-button" name="r1">
+
+              <label>Female</label>
+            </div>
+            
+            <div class="input-name">
+              <select class="country">
+                <option>Select a country</option>
+                <option>UAE</option>
+                <option>Japan</option>
+                <option>Pakistan</option>
+                <option>india</option>
+                <option>soudia</option>
+                <option>london</option>
+              </select>
+             
+            </div>
+            
+                <div class="input-name">
+                 <input type="checkbox" class="check-button">
+                 <label> I accept the termsand conditions</label>
+            </div>
+
+             <div class="input-name">
+                 <input type="submit" class="button " value="Signup">
+            </div>
+
+            
+        </form>
+    </div>
+  </div>
+
+   <a class="back" href="./index.html">Go Back</a>
+
+</body>
+</html>
